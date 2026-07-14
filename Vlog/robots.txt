@@ -1,0 +1,8 @@
+# robots.txt - Deforestación en Áncash
+# Blog ambiental sobre deforestación en la región Áncash, Perú
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://deforestacion-ancash.netlify.app/sitemap.xml

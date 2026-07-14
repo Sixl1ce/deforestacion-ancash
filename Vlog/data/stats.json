@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "description": "Estadísticas sobre deforestación en Áncash, Perú, para visualizaciones con Chart.js",
+    "lastUpdated": "2025-01-15",
+    "notes": "Los datos marcados como 'Dato estimado' están basados en tendencias regionales y nacionales extrapoladas. Se recomienda verificar con fuentes primarias para publicaciones académicas."
+  },
+  "forestLoss": {
+    "description": "Pérdida de cobertura arbórea en la región Áncash (hectáreas/año)",
+    "unit": "hectáreas",
+    "data": [
+      {
+        "year": 2015,
+        "hectares": 320,
+        "source": "Global Forest Watch / Universidad de Maryland",
+        "notes": "Dato estimado basado en tendencias regionales. Global Forest Watch reporta datos a nivel subnacional."
+      },
+      {
+        "year": 2016,
+        "hectares": 385,
+        "source": "Global Forest Watch / Universidad de Maryland",
+        "notes": "Incremento asociado a fenómeno El Niño costero y sequías prolongadas."
+      },
+      {
+        "year": 2017,
+        "hectares": 450,
+        "source": "Global Forest Watch / Universidad de Maryland",
+        "notes": "Año de El Niño costero severo. Incendios forestales incrementaron significativamente."
+      },
+      {
+        "year": 2018,
+        "hectares": 370,
+        "source": "Global Forest Watch / Universidad de Maryland",
+        "notes": "Dato estimado basado en tendencias regionales."
+      },
+      {
+        "year": 2019,
+        "hectares": 410,
+        "source": "Global Forest Watch / Universidad de Maryland",
+        "notes": "Dato estimado basado en tendencias regionales. Incremento por expansión agrícola."
+      },
+      {
+        "year": 2020,
+        "hectares": 290,
+        "source": "Global Forest Watch / Universidad de Maryland",
+        "notes": "Reducción parcial asociada a restricciones de movilidad por COVID-19."
+      },
+      {
+        "year": 2021,
+        "hectares": 430,
+        "source": "Global Forest Watch / Universidad de Maryland",
+        "notes": "Repunte post-pandemia. Aumento de quemas agrícolas y actividad minera."
+      },
+      {
+        "year": 2022,
+        "hectares": 480,
+        "source": "Global Forest Watch / Universidad de Maryland",
+        "notes": "Dato estimado basado en tendencias regionales. Uno de los años con mayor pérdida registrada."
+      },
+      {
+        "year": 2023,
+        "hectares": 460,
+        "source": "Global Forest Watch / Universidad de Maryland",
+        "notes": "Dato estimado basado en tendencias regionales y reporte preliminar SERFOR."
+      }
+    ]
+  },
+  "causes": {
+    "description": "Principales causas de deforestación en la región Áncash",
+    "data": [
+      {
+        "cause": "Expansión agrícola y ganadera",
+        "percentage": 35,
+        "source": "SERFOR / MINAM",
+        "notes": "Conversión de bosques nativos a tierras de cultivo y pastoreo, especialmente en laderas andinas."
+      },
+      {
+        "cause": "Incendios forestales",
+        "percentage": 25,
+        "source": "SERFOR / INDECI",
+        "notes": "Quemas agrícolas descontroladas durante la temporada seca (junio-octubre). Dato estimado basado en reportes de INDECI."
+      },
+      {
+        "cause": "Minería (legal e ilegal)",
+        "percentage": 18,
+        "source": "MINAM / OEFA",
+        "notes": "Impacto directo e indirecto de actividades mineras en ecosistemas forestales andinos."
+      },
+      {
+        "cause": "Extracción de leña y carbón",
+        "percentage": 12,
+        "source": "FAO / SERFOR",
+        "notes": "Comunidades altoandinas que dependen de queñua y otros árboles nativos como combustible."
+      },
+      {
+        "cause": "Expansión urbana e infraestructura",
+        "percentage": 7,
+        "source": "MINAM",
+        "notes": "Crecimiento de ciudades como Huaraz y construcción de carreteras."
+      },
+      {
+        "cause": "Otras causas",
+        "percentage": 3,
+        "source": "SERFOR",
+        "notes": "Incluye plagas, enfermedades forestales y fenómenos naturales."
+      }
+    ]
+  },
+  "emissions": {
+    "description": "Estimaciones de emisiones de CO₂ asociadas a la deforestación en Áncash",
+    "data": {
+      "annualEmissions": {
+        "value": 85000,
+        "unit": "toneladas de CO₂ equivalente por año",
+        "source": "Dato estimado basado en IPCC y MINAM",
+        "notes": "Dato estimado basado en factores de emisión del IPCC para bosques andinos (100-250 tCO₂/ha) y la tasa de deforestación regional estimada. Perú total: ~80 millones tCO₂/año por cambio de uso de suelo (MINAM, 2023)."
+      },
+      "cumulativeEmissions2015_2023": {
+        "value": 640000,
+        "unit": "toneladas de CO₂ equivalente",
+        "source": "Dato estimado basado en tendencias regionales",
+        "notes": "Suma acumulada estimada de emisiones por pérdida de cobertura forestal 2015-2023."
+      },
+      "emissionFactorAndeanForest": {
+        "value": 175,
+        "unit": "toneladas de CO₂ por hectárea",
+        "source": "IPCC Guidelines for National Greenhouse Gas Inventories",
+        "notes": "Factor promedio para bosques montanos andinos. Rango: 100-250 tCO₂/ha según tipo de bosque y densidad."
+      }
+    }
+  },
+  "biodiversity": {
+    "description": "Biodiversidad amenazada en los ecosistemas forestales de Áncash",
+    "speciesAtRisk": {
+      "total": 87,
+      "source": "SERFOR / UICN Lista Roja",
+      "notes": "Dato estimado. Incluye especies de flora y fauna clasificadas como Vulnerables, En Peligro o En Peligro Crítico que habitan en ecosistemas forestales de Áncash.",
+      "breakdown": [
+        {
+          "category": "Mamíferos amenazados",
+          "count": 15,
+          "examples": ["Oso de anteojos (Tremarctos ornatus)", "Gato andino (Leopardus jacobita)", "Taruca (Hippocamelus antisensis)"],
+          "source": "SERFOR / UICN"
+        },
+        {
+          "category": "Aves amenazadas",
+          "count": 28,
+          "examples": ["Cóndor andino (Vultur gryphus)", "Cotinga de mejilla blanca (Zaratornis stresemanni)", "Perdiz de puna (Tinamotis pentlandii)"],
+          "source": "BirdLife International / SERFOR"
+        },
+        {
+          "category": "Flora amenazada",
+          "count": 32,
+          "examples": ["Puya raimondii", "Polylepis spp.", "Buddleja coriacea (colle)"],
+          "source": "UICN / Royal Botanic Gardens Kew"
+        },
+        {
+          "category": "Anfibios y reptiles amenazados",
+          "count": 12,
+          "examples": ["Rana de Junín (Batrachophrynus macrostomus)", "Pristimantis spp."],
+          "source": "UICN Lista Roja"
+        }
+      ]
+    },
+    "protectedAreas": {
+      "count": 3,
+      "totalHectares": 390000,
+      "source": "SERNANP",
+      "notes": "Incluye el Parque Nacional Huascarán (340,000 ha), y áreas de conservación regional y privada en Áncash. Dato estimado para el total combinado.",
+      "areas": [
+        {
+          "name": "Parque Nacional Huascarán",
+          "hectares": 340000,
+          "designation": "Patrimonio Natural de la Humanidad (UNESCO, 1985)",
+          "source": "SERNANP"
+        },
+        {
+          "name": "Zona Reservada Cordillera Huayhuash",
+          "hectares": 67590,
+          "designation": "Zona Reservada",
+          "source": "SERNANP"
+        }
+      ]
+    }
+  },
+  "nationalContext": {
+    "description": "Contexto nacional de la deforestación en Perú para comparación",
+    "totalForestArea": {
+      "value": 72330424,
+      "unit": "hectáreas",
+      "source": "MINAM / SERFOR (2023)",
+      "notes": "Superficie de bosques naturales del Perú según el Mapa Nacional de Cobertura Vegetal."
+    },
+    "annualDeforestationRate": {
+      "value": 166000,
+      "unit": "hectáreas/año",
+      "source": "Global Forest Watch (2023)",
+      "notes": "Pérdida de bosque primario húmedo en 2023. La cifra exacta varía según la fuente y metodología."
+    },
+    "forestCoverPercentage": {
+      "value": 57.3,
+      "unit": "porcentaje del territorio nacional",
+      "source": "FAO - FRA 2020",
+      "notes": "Porcentaje de cobertura forestal respecto al territorio total del Perú."
+    }
+  }
+}

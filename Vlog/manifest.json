@@ -1,0 +1,29 @@
+{
+  "name": "Deforestación en Áncash - Blog Ambiental",
+  "short_name": "Deforestación Áncash",
+  "description": "Blog educativo sobre la deforestación, conservación de bosques andinos y biodiversidad en la región Áncash, Perú. Información basada en datos de SERFOR, MINAM, Global Forest Watch y otras fuentes verificables.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#2E7D32",
+  "background_color": "#FAF9F5",
+  "lang": "es",
+  "dir": "ltr",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "environment"],
+  "prefer_related_applications": false
+}

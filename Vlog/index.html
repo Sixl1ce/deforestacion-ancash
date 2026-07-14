@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2E7D32">
+  <title>Deforestación en Áncash: Nuestro Bosque, Nuestro Futuro</title>
+  
+  <!-- SEO & Open Graph -->
+  <meta name="description" content="Descubre la problemática de la deforestación en Áncash y Huaraz. Información real, mapas interactivos, consecuencias climáticas y cómo puedes ayudar a proteger nuestros bosques andinos.">
+  <meta name="keywords" content="deforestación, áncash, huaraz, cordillera blanca, medio ambiente, cambio climático, polylepis, queñua, conservación, perú">
+  <meta name="author" content="Vlog Ambiental">
+  <meta property="og:title" content="Deforestación en Áncash: Nuestro Bosque, Nuestro Futuro">
+  <meta property="og:description" content="Descubre la problemática de la deforestación en Áncash y Huaraz. Información real, mapas interactivos y consecuencias climáticas.">
+  <meta property="og:image" content="./assets/images/hero.png">
+  <meta property="og:url" content="https://deforestacion-ancash.netlify.app/">
+  <meta property="og:type" content="website">
+  
+  <!-- PWA -->
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+  
+  <!-- Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Leaflet CSS for Maps -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Deforestación en Áncash",
+    "url": "https://deforestacion-ancash.netlify.app/",
+    "description": "Sitio web educativo sobre el impacto ambiental y la deforestación en la región Áncash, Perú."
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Reading Progress Bar -->
+  <div id="reading-progress" aria-hidden="true"></div>
+
+  <!-- Main Navigation -->
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__brand" aria-label="Volver al inicio">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22v-6m-4-6l4-6 4 6m-4-6v12M4 22h16"/>
+        </svg>
+        <span>Áncash Verde</span>
+      </a>
+      
+      <div class="navbar__links" id="nav-links">
+        <a href="#inicio" class="navbar__link">Inicio</a>
+        <a href="#problema" class="navbar__link">El Problema</a>
+        <a href="#huaraz" class="navbar__link">Huaraz</a>
+        <a href="#consecuencias" class="navbar__link">Consecuencias</a>
+        <a href="#soluciones" class="navbar__link">Soluciones</a>
+      </div>
+
+      <div class="navbar__actions">
+        <button class="navbar__btn" id="theme-toggle" aria-label="Cambiar modo claro/oscuro">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="navbar__btn" data-action="open-search" aria-label="Abrir buscador (Ctrl+K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+        <button class="navbar__btn navbar__toggle" aria-label="Abrir menú móvil" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section id="inicio" class="hero" aria-label="Inicio">
+      <div class="hero__bg">
+        <img src="./assets/images/hero.png" alt="Paisaje de un bosque andino de queñual con montañas nevadas al fondo" fetchpriority="high">
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content stagger">
+        <h1 class="hero__title reveal">Deforestación en Áncash: un problema que afecta nuestro futuro</h1>
+        <p class="hero__subtitle reveal">Nuestros bosques andinos están desapareciendo. Comprender las causas y consecuencias es el primer paso para proteger la vida, el agua y el clima de nuestra región.</p>
+        <a href="#problema" class="hero__cta reveal">
+          Conocer más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+        </a>
+      </div>
+      <div class="hero__scroll-indicator">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+      </div>
+    </section>
+
+    <!-- ¿Qué es la deforestación? -->
+    <section id="problema" class="section container">
+      <div class="section__header reveal">
+        <span class="section__overline">El Problema Central</span>
+        <h2 class="section__title">¿Qué es la deforestación?</h2>
+        <p class="section__subtitle">Es la eliminación de la cubierta forestal de un territorio, transformando un ecosistema vivo en terrenos para otros usos, lo que genera un impacto devastador en el medio ambiente global y local.</p>
+      </div>
+
+      <div class="cards-grid stagger">
+        <article class="card reveal">
+          <div class="card__icon">🔥</div>
+          <h3 class="card__title">Tala e Incendios</h3>
+          <p class="card__text">La conversión de bosques mediante la tala para madera o leña, y el uso descontrolado de incendios para preparar terrenos (quemas), son las formas más comunes y agresivas de pérdida forestal.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🌾</div>
+          <h3 class="card__title">Expansión Agrícola</h3>
+          <p class="card__text">El crecimiento demográfico y económico impulsa la conversión de ecosistemas naturales en tierras para agricultura y pastoreo de ganado.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🌍</div>
+          <h3 class="card__title">Pérdida de Equilibrio</h3>
+          <p class="card__text">Al talar árboles, se elimina el hogar de miles de especies y se interrumpe el ciclo hídrico, afectando directamente la disponibilidad de agua dulce.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- La deforestación en Áncash -->
+    <section id="ancash" class="section section--alt">
+      <div class="container content-block">
+        <div class="content-block__text reveal-left">
+          <span class="section__overline">Realidad Regional</span>
+          <h2>La deforestación en Áncash</h2>
+          <p>A diferencia de la Amazonía, en Áncash la deforestación afecta ecosistemas de alta montaña frágiles, principalmente a los <strong>bosques de Queñual (Polylepis)</strong>, Quisuar y Aliso.</p>
+          <ul>
+            <li><strong>Tala ilegal:</strong> Principalmente para leña, carbón y uso en construcción local. <span class="source-tag">SERFOR</span></li>
+            <li><strong>Expansión agrícola:</strong> Avance de la frontera agrícola sobre laderas andinas y quema de pastizales que escapan de control.</li>
+            <li><strong>Minería:</strong> Actividades mineras informales que remueven la capa vegetal superficial.</li>
+            <li><strong>Crecimiento urbano:</strong> Expansión desordenada de ciudades en el Callejón de Huaylas.</li>
+          </ul>
+        </div>
+        
+        <div class="content-block__image reveal-right">
+          <!-- Interactive Slider Component -->
+          <div class="comparison-slider" aria-label="Control deslizante antes y después de la deforestación">
+            <div class="comparison-slider__after">
+              <img src="./assets/images/after.png" alt="Ladera andina deforestada y árida" loading="lazy">
+              <span class="comparison-slider__label comparison-slider__label--after">Después</span>
+            </div>
+            <div class="comparison-slider__before">
+              <img src="./assets/images/before.png" alt="Bosque de queñual sano y denso" loading="lazy">
+              <span class="comparison-slider__label comparison-slider__label--before">Antes</span>
+            </div>
+            <div class="comparison-slider__handle" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0" aria-label="Ajustar comparación"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apartado Especial: Huaraz -->
+    <section id="huaraz" class="section container">
+      <div class="section__header reveal">
+        <span class="section__overline">Foco Local</span>
+        <h2 class="section__title">Impacto en Huaraz y la Cordillera Blanca</h2>
+        <p class="section__subtitle">La pérdida de áreas verdes en la capital de Áncash y sus alrededores tiene consecuencias catastróficas para los glaciares tropicales más grandes del mundo.</p>
+      </div>
+
+      <div class="content-block content-block--reverse">
+        <div class="content-block__text reveal-right">
+          <h3>Agua, Clima y Supervivencia</h3>
+          <p>La subcuenca del río Quillcay y las faldas de la Cordillera Blanca han perdido gran parte de su cobertura vegetal nativa.</p>
+          <p><strong>El problema del Carbono Negro:</strong> Los incendios forestales y la tala generan hollín (carbono negro) que se deposita sobre los nevados como el Huascarán, acelerando dramáticamente su derretimiento al absorber más calor solar. <span class="source-tag">INAIGEM</span></p>
+          <p>Además, esto afecta gravemente al <strong>turismo</strong> (motor económico local) y pone en riesgo el suministro de agua para consumo y agricultura en el Callejón de Huaylas.</p>
+        </div>
+        <div class="content-block__image reveal-left">
+          <img src="./assets/images/huaraz.png" alt="Vista panorámica de Huaraz y la Cordillera Blanca" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Mapas interactivos SVG -->
+    <section id="mapas" class="section section--alt">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Geografía del Impacto</h2>
+          <p class="section__subtitle">Explora las zonas más vulnerables de nuestra región.</p>
+        </div>
+
+        <div class="map-tabs reveal">
+          <button class="map-tabs__btn active" data-target="map-ancash">Región Áncash</button>
+          <button class="map-tabs__btn" data-target="map-world">Impacto Global</button>
+        </div>
+
+        <!-- Mapa de Áncash (Leaflet) -->
+        <div id="map-ancash" class="map-panel active reveal-scale">
+          <div class="map-container">
+            <h3 class="map-container__title">Zonas Críticas en Áncash</h3>
+            <div id="leaflet-map-ancash" style="height: 400px; width: 100%; border-radius: var(--radius-md); z-index: 1;"></div>
+          </div>
+        </div>
+
+        <!-- Mapa Mundial (Leaflet) -->
+        <div id="map-world" class="map-panel reveal-scale">
+          <div class="map-container">
+            <h3 class="map-container__title">Deforestación en el Mundo</h3>
+            <div id="leaflet-map-world" style="height: 400px; width: 100%; border-radius: var(--radius-md); z-index: 1;"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Consecuencias -->
+    <section id="consecuencias" class="section container">
+      <div class="section__header reveal">
+        <span class="section__overline">Efecto Dominó</span>
+        <h2 class="section__title">Consecuencias de la Deforestación</h2>
+      </div>
+
+      <div class="cards-grid stagger">
+        <div class="card reveal">
+          <div class="card__icon">🐾</div>
+          <h3 class="card__title">Pérdida de Biodiversidad</h3>
+          <p class="card__text">Especies emblemáticas como el Oso de anteojos y el Gato andino pierden su hábitat, acercándolos a la extinción local.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card__icon">🏜️</div>
+          <h3 class="card__title">Erosión del Suelo</h3>
+          <p class="card__text">Sin las raíces de los árboles para sujetar la tierra, las laderas andinas sufren desertificación y pierden fertilidad.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card__icon">💧</div>
+          <h3 class="card__title">Alteración del Ciclo Hídrico</h3>
+          <p class="card__text">Los bosques regulan el flujo de agua. Su pérdida disminuye la filtración hacia los acuíferos, secando manantiales en la época seca.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card__icon">⚠️</div>
+          <h3 class="card__title">Riesgo de Deslizamientos</h3>
+          <p class="card__text">La tierra suelta por falta de cobertura vegetal aumenta exponencialmente el riesgo de huaicos y aluviones durante la temporada de lluvias.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estadísticas Chart.js -->
+    <section id="estadisticas" class="section section--alt">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Los Datos Hablan</h2>
+          <p class="section__subtitle">Análisis estadístico basado en reportes oficiales sobre la degradación forestal.</p>
+        </div>
+
+        <div class="stats-bar stagger">
+          <div class="stats-bar__item reveal">
+            <div class="stats-bar__number">+150k</div>
+            <div class="stats-bar__label">Hectáreas perdidas en Perú anualmente</div>
+            <div class="stats-bar__source">Fuente: MINAM</div>
+          </div>
+          <div class="stats-bar__item reveal">
+            <div class="stats-bar__number">68%</div>
+            <div class="stats-bar__label">De los glaciares peruanos ya han desaparecido</div>
+            <div class="stats-bar__source">Fuente: INAIGEM (Acelerado por deforestación)</div>
+          </div>
+          <div class="stats-bar__item reveal">
+            <div class="stats-bar__number">#1</div>
+            <div class="stats-bar__label">Causa de emisiones de GEI en Perú</div>
+            <div class="stats-bar__source">Deforestación y uso de suelo</div>
+          </div>
+        </div>
+
+        <div class="charts-grid reveal" style="margin-top: var(--space-2xl);">
+          <div class="chart-card">
+            <h3 class="chart-card__title">Tendencia de Pérdida Forestal (Perú)</h3>
+            <p class="chart-card__source">Datos estimados (Global Forest Watch)</p>
+            <canvas id="chart-loss" aria-label="Gráfico lineal mostrando la tendencia de pérdida de bosques"></canvas>
+          </div>
+          <div class="chart-card">
+            <h3 class="chart-card__title">Causas y Perturbaciones (Perú)</h3>
+            <p class="chart-card__source">Datos en kha y Mha (Global Forest Watch)</p>
+            <canvas id="chart-causes" aria-label="Gráfico circular mostrando las causas de la deforestación"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curiosidades -->
+    <section id="curiosidades" class="section container">
+      <div class="curiosity-box reveal-scale">
+        <div class="curiosity-box__emoji">💡</div>
+        <div id="curiosity-fact" class="curiosity-box__text">Cargando dato curioso...</div>
+        <div id="curiosity-source" class="curiosity-box__source"></div>
+        <button id="next-fact-btn" class="curiosity-box__btn">
+          <span>Mostrar otra curiosidad</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 2v6h-6M3 12a9 9 0 1 0 2.6-6.4L2 8"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ¿Qué podemos hacer? (Soluciones) -->
+    <section id="soluciones" class="section section--alt">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__overline">Llamado a la Acción</span>
+          <h2 class="section__title">¿Qué podemos hacer?</h2>
+          <p class="section__subtitle">Todos podemos ser parte de la solución. Pequeñas acciones generan grandes impactos.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__year">Acción 1</span>
+            <h3 class="timeline__title">Reforestación con especies nativas</h3>
+            <p class="timeline__text">Participa en campañas locales de siembra de queñuales y alisos. A diferencia del pino o eucalipto (introducidos), las especies nativas no secan el suelo y retienen mejor la humedad.</p>
+          </div>
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__year">Acción 2</span>
+            <h3 class="timeline__title">Educación y Concientización</h3>
+            <p class="timeline__text">Comparte información sobre la importancia de los bosques andinos. La ignorancia es el principal aliado de la deforestación.</p>
+          </div>
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__year">Acción 3</span>
+            <h3 class="timeline__title">Denunciar la tala ilegal</h3>
+            <p class="timeline__text">Si observas tala, comercio ilegal de madera o quemas descontroladas, repórtalo a las autoridades competentes como SERFOR, la Fiscalía Ambiental o la Policía Ecológica.</p>
+          </div>
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__year">Acción 4</span>
+            <h3 class="timeline__title">Turismo Responsable</h3>
+            <p class="timeline__text">Al visitar el Parque Nacional Huascarán, no enciendas fogatas cerca de la vegetación, no arranques plantas autóctonas y respeta los senderos establecidos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="section container">
+      <div class="section__header reveal">
+        <h2 class="section__title">Nuestra Riqueza Natural</h2>
+        <p class="section__subtitle">Lo que estamos luchando por proteger.</p>
+      </div>
+
+      <div class="gallery-grid stagger">
+        <div class="gallery-item reveal" tabindex="0" role="button" aria-label="Ver imagen ampliada de Puya Raimondii">
+          <img src="./assets/images/puya-raimondii.png" alt="Flora andina" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__caption">Flora Andina (Puya Raimondii y afines)</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" tabindex="0" role="button" aria-label="Ver imagen ampliada del Oso de Anteojos">
+          <img src="./assets/images/oso-anteojos.png" alt="Oso andino" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__caption">Oso de anteojos (Tremarctos ornatus)</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" tabindex="0" role="button" aria-label="Ver imagen ampliada del paisaje andino">
+          <img src="./assets/images/hero.png" alt="Bosque de queñuales y montañas nevadas" loading="lazy">
+          <div class="gallery-item__overlay">
+            <span class="gallery-item__caption">Bosques de Polylepis protegiendo las montañas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section id="video" class="section section--alt">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Vlog Ambiental</h2>
+        </div>
+        
+        <div class="video-grid reveal-scale">
+          <div class="video-card">
+            <!-- Embed local o de YouTube (Ejemplo con iframe dummy) -->
+            <div class="video-card__embed">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/zJ5b8fL5a6k?rel=0" title="Deforestación y minería ilegal en Perú" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video-card__info">
+              <h3 class="video-card__title">Deforestación en el Perú: Situación y Retos</h3>
+              <p class="video-card__desc">Un análisis detallado sobre la pérdida de nuestros bosques, la expansión agrícola descontrolada y el impacto directo en el clima de nuestras regiones.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Noticias (Dynamic) -->
+    <section id="noticias" class="section container">
+      <div class="section__header reveal">
+        <h2 class="section__title">Últimas Noticias</h2>
+      </div>
+      <div id="news-container" class="news-grid stagger">
+        <!-- Inyectado vía JS (data.js) -->
+        <p class="card__text" style="text-align:center; grid-column: 1/-1;">Cargando noticias...</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section--alt">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Preguntas Frecuentes</h2>
+        </div>
+
+        <div class="faq-list stagger">
+          <div class="faq-item reveal">
+            <button class="faq-item__question" aria-expanded="false">
+              ¿Por qué es importante el Queñual?
+              <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner">
+                Los árboles de queñua (Polylepis) son únicos porque pueden crecer a altitudes extremas (hasta 5,000 m.s.n.m.). Su corteza exfoliable actúa como un aislante térmico, protegiéndolos de las heladas. Además, actúan como "esponjas" naturales que capturan agua de la neblina y la lluvia, infiltrándola en el suelo y regulando el caudal de los ríos que van hacia Huaraz y la costa.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-item__question" aria-expanded="false">
+              ¿Cómo afecta la deforestación al cambio climático?
+              <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner">
+                Al talar o quemar árboles, todo el dióxido de carbono (CO2) que almacenaron durante su vida se libera a la atmósfera, contribuyendo al efecto invernadero. Además, se pierde un "sumidero de carbono" permanente. En Áncash, los incendios generan hollín que oscurece los glaciares, acelerando su derretimiento al absorber más calor solar.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-item__question" aria-expanded="false">
+              ¿Puedo plantar pinos o eucaliptos para reforestar?
+              <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner">
+                Aunque crecen rápido y sirven para la madera, el pino y el eucalipto son especies exóticas (introducidas). Consumen inmensas cantidades de agua, acidifican el suelo e impiden que crezca la flora nativa debajo de ellos, lo que destruye el ecosistema local. Siempre es mejor reforestar con plantas nativas como Queñua, Aliso, Quisuar o Molle.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Referencias -->
+    <section id="referencias" class="section container">
+      <div class="section__header reveal">
+        <h2 class="section__title">Fuentes y Referencias</h2>
+        <p class="section__subtitle">La información presentada está fundamentada en investigaciones y datos de organizaciones oficiales.</p>
+      </div>
+
+      <div class="references-list reveal">
+        <div class="reference-item">
+          <div class="reference-item__icon">🌿</div>
+          <div>
+            <div class="reference-item__name">Ministerio del Ambiente (MINAM)</div>
+            <a href="https://www.gob.pe/minam" class="reference-item__url" target="_blank" rel="noopener">https://www.gob.pe/minam</a>
+          </div>
+        </div>
+        <div class="reference-item">
+          <div class="reference-item__icon">🌳</div>
+          <div>
+            <div class="reference-item__name">Servicio Nacional Forestal y de Fauna Silvestre (SERFOR)</div>
+            <a href="https://www.gob.pe/serfor" class="reference-item__url" target="_blank" rel="noopener">https://www.gob.pe/serfor</a>
+          </div>
+        </div>
+        <div class="reference-item">
+          <div class="reference-item__icon">🛰️</div>
+          <div>
+            <div class="reference-item__name">Global Forest Watch (GFW)</div>
+            <a href="https://www.globalforestwatch.org/" class="reference-item__url" target="_blank" rel="noopener">https://www.globalforestwatch.org/</a>
+          </div>
+        </div>
+        <div class="reference-item">
+          <div class="reference-item__icon">🏔️</div>
+          <div>
+            <div class="reference-item__name">Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montaña (INAIGEM)</div>
+            <a href="https://www.gob.pe/inaigem" class="reference-item__url" target="_blank" rel="noopener">https://www.gob.pe/inaigem</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-6m-4-6l4-6 4 6m-4-6v12M4 22h16"/></svg>
+            <span>Áncash Verde</span>
+          </div>
+          <p class="footer__desc">Un proyecto educativo enfocado en generar conciencia sobre la deforestación y la pérdida de ecosistemas de montaña en la región Áncash, Perú.</p>
+        </div>
+        
+        <div>
+          <h4 class="footer__heading">Secciones</h4>
+          <a href="#problema" class="footer__link">El Problema</a>
+          <a href="#huaraz" class="footer__link">Impacto en Huaraz</a>
+          <a href="#soluciones" class="footer__link">Soluciones</a>
+          <a href="#galeria" class="footer__link">Galería Natural</a>
+        </div>
+        
+        <div>
+          <h4 class="footer__heading">Organizaciones</h4>
+          <a href="https://www.gob.pe/serfor" target="_blank" class="footer__link">SERFOR</a>
+          <a href="https://www.gob.pe/minam" target="_blank" class="footer__link">MINAM</a>
+          <a href="https://www.globalforestwatch.org/" target="_blank" class="footer__link">Global Forest Watch</a>
+          <a href="https://www.wwf.org.pe/" target="_blank" class="footer__link">WWF Perú</a>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <div class="footer__copy">&copy; 2026 Vlog Ambiental - Deforestación en Áncash.</div>
+        <div class="footer__credits">Desarrollado para la concientización ambiental.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="Buscador interno" aria-hidden="true">
+    <div class="search-modal__inner">
+      <div class="search-modal__input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="search-input" class="search-modal__input" placeholder="Buscar especies, lugares, temas... (Ej: Huaraz, Queñua)" aria-label="Término de búsqueda">
+      </div>
+      <div id="search-results" class="search-modal__results" role="listbox"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imagen" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox__close" aria-label="Cerrar imagen">×</button>
+    <img id="lightbox-img" src="" alt="" class="lightbox__img">
+    <div id="lightbox-caption" class="lightbox__caption"></div>
+  </div>
+
+  <!-- Back to top button -->
+  <a href="#inicio" id="back-to-top" class="back-to-top" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+  <script src="./js/data.js" defer></script>
+  <script src="./js/search.js" defer></script>
+  <script src="./js/slider.js" defer></script>
+  <script src="./js/maps.js" defer></script>
+  <script src="./js/charts.js" defer></script>
+  <script src="./js/app.js" defer></script>
+
+</body>
+</html>

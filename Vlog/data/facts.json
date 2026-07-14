@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "fact": "¿Sabías que los bosques de queñua (Polylepis) son considerados los bosques que crecen a mayor altitud en el mundo, encontrándose a más de 5,000 metros sobre el nivel del mar en los Andes peruanos?",
+    "source": "FAO - Evaluación de los Recursos Forestales Mundiales",
+    "category": "bosques"
+  },
+  {
+    "id": 2,
+    "fact": "¿Sabías que la Puya Raimondii, la bromeliácea más grande del mundo, puede alcanzar hasta 12 metros de altura y florece una sola vez en su vida, después de 80 a 100 años de crecimiento, antes de morir?",
+    "source": "SERNANP - Parque Nacional Huascarán",
+    "category": "flora"
+  },
+  {
+    "id": 3,
+    "fact": "¿Sabías que el oso de anteojos (Tremarctos ornatus), la única especie de oso en Sudamérica, habita en los bosques montanos de Áncash y está clasificado como 'Vulnerable' por la UICN? Se estima que quedan menos de 10,000 individuos en estado silvestre.",
+    "source": "UICN Lista Roja / SERFOR",
+    "category": "fauna"
+  },
+  {
+    "id": 4,
+    "fact": "¿Sabías que los glaciares de la Cordillera Blanca en Áncash han perdido aproximadamente el 53% de su superficie desde la década de 1960, y que la deforestación de los bosques circundantes acelera este proceso al reducir la regulación climática local?",
+    "source": "ANA - Autoridad Nacional del Agua / INAIGEM",
+    "category": "clima"
+  },
+  {
+    "id": 5,
+    "fact": "¿Sabías que un solo árbol de queñua puede captar hasta 30 litros de agua al día a través de la condensación de la neblina en sus hojas, actuando como una verdadera 'fábrica de agua' para las comunidades altoandinas?",
+    "source": "MINAM - Programa Nacional de Conservación de Bosques",
+    "category": "agua"
+  },
+  {
+    "id": 6,
+    "fact": "¿Sabías que Perú ocupa el segundo lugar en Sudamérica y el noveno a nivel mundial en superficie forestal, con más de 72 millones de hectáreas de bosques, pero pierde aproximadamente 150,000 hectáreas cada año?",
+    "source": "Global Forest Watch / MINAM",
+    "category": "datos"
+  },
+  {
+    "id": 7,
+    "fact": "¿Sabías que el Parque Nacional Huascarán, ubicado en la Cordillera Blanca de Áncash, fue declarado Patrimonio Natural de la Humanidad por la UNESCO en 1985 y Reserva de Biósfera en 1977, albergando más de 900 especies de flora?",
+    "source": "UNESCO / SERNANP",
+    "category": "bosques"
+  },
+  {
+    "id": 8,
+    "fact": "¿Sabías que el cóndor andino (Vultur gryphus), el ave voladora más grande del mundo con una envergadura de hasta 3.3 metros, depende de los ecosistemas montañosos de Áncash para anidar y buscar alimento?",
+    "source": "SERFOR / BirdLife International",
+    "category": "fauna"
+  },
+  {
+    "id": 9,
+    "fact": "¿Sabías que la deforestación tropical contribuye con aproximadamente el 10% de las emisiones globales de gases de efecto invernadero, más que todo el sector del transporte de la Unión Europea?",
+    "source": "IPCC - Informe Especial sobre Cambio Climático y Tierras (2019)",
+    "category": "clima"
+  },
+  {
+    "id": 10,
+    "fact": "¿Sabías que los bofedales (humedales altoandinos) de Áncash actúan como esponjas naturales que almacenan agua durante la temporada de lluvias y la liberan lentamente en la temporada seca, abasteciendo a ciudades como Huaraz?",
+    "source": "ANA - Autoridad Nacional del Agua",
+    "category": "agua"
+  },
+  {
+    "id": 11,
+    "fact": "¿Sabías que la queñua (Polylepis) tiene una corteza que se desprende en láminas delgadas de color rojizo, una adaptación que le permite protegerse de las heladas extremas y la intensa radiación ultravioleta de las alturas andinas?",
+    "source": "Royal Botanic Gardens, Kew",
+    "category": "flora"
+  },
+  {
+    "id": 12,
+    "fact": "¿Sabías que la pérdida de una hectárea de bosque andino puede liberar entre 100 y 250 toneladas de CO₂ almacenado en la biomasa y el suelo, contribuyendo significativamente al calentamiento global?",
+    "source": "FAO / IPCC",
+    "category": "datos"
+  },
+  {
+    "id": 13,
+    "fact": "¿Sabías que el gato andino (Leopardus jacobita), uno de los felinos más raros del mundo con menos de 2,500 individuos estimados, habita en las zonas rocosas altoandinas de Áncash y está clasificado como 'En Peligro' por la UICN?",
+    "source": "UICN Lista Roja / Alianza Gato Andino",
+    "category": "fauna"
+  },
+  {
+    "id": 14,
+    "fact": "¿Sabías que la Cordillera Blanca de Áncash contiene la mayor concentración de glaciares tropicales del mundo, con más de 700 glaciares individuales que dependen de la vegetación circundante para regular la temperatura y la humedad?",
+    "source": "INAIGEM / ANA",
+    "category": "agua"
+  },
+  {
+    "id": 15,
+    "fact": "¿Sabías que el ichu (Stipa ichu), el pasto que cubre las punas de Áncash por encima de los 3,800 metros, almacena grandes cantidades de carbono en sus raíces y es fundamental para prevenir la erosión del suelo en los ecosistemas altoandinos?",
+    "source": "MINAM / Instituto de Montaña",
+    "category": "flora"
+  }
+]

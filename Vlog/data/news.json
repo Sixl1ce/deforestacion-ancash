@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "SERFOR impulsa campaña de reforestación con queñuales en Áncash",
+    "summary": "El Servicio Nacional Forestal y de Fauna Silvestre (SERFOR) lanzó una campaña de reforestación en la región Áncash, plantando más de 50,000 plantones de queñua (Polylepis) en las zonas altoandinas de la Cordillera Blanca y Cordillera Negra. La iniciativa busca recuperar ecosistemas degradados y fortalecer los servicios ecosistémicos hídricos para las comunidades locales.",
+    "date": "2024-06-15",
+    "source": "SERFOR",
+    "sourceUrl": "https://www.gob.pe/serfor",
+    "imageAlt": "Plantación de queñuales en zonas altoandinas de la Cordillera Blanca, Áncash"
+  },
+  {
+    "id": 2,
+    "title": "Incendios forestales arrasan más de 200 hectáreas en Áncash durante temporada seca",
+    "summary": "Durante la temporada seca de 2024, incendios forestales afectaron más de 200 hectáreas de cobertura vegetal en las provincias de Huaraz, Carhuaz y Yungay. El SERNANP y los bomberos forestales trabajaron para controlar los siniestros, que amenazaron áreas de amortiguamiento del Parque Nacional Huascarán. Las causas principales fueron quemas agrícolas no controladas.",
+    "date": "2024-08-22",
+    "source": "INDECI",
+    "sourceUrl": "https://www.gob.pe/indeci",
+    "imageAlt": "Incendio forestal en ladera de montaña en la provincia de Huaraz, Áncash"
+  },
+  {
+    "id": 3,
+    "title": "Global Forest Watch: Perú perdió 166 mil hectáreas de bosque primario en 2023",
+    "summary": "Según datos de Global Forest Watch y la Universidad de Maryland, Perú registró la pérdida de aproximadamente 166,000 hectáreas de bosque primario húmedo en 2023, consolidándose como uno de los países con mayor deforestación en América Latina. En la sierra, regiones como Áncash enfrentan la degradación de bosques nativos de Polylepis y otros ecosistemas andinos por expansión agrícola y minería.",
+    "date": "2024-04-10",
+    "source": "Global Forest Watch",
+    "sourceUrl": "https://www.globalforestwatch.org/dashboards/country/PER",
+    "imageAlt": "Mapa satelital mostrando pérdida de cobertura forestal en Perú"
+  },
+  {
+    "id": 4,
+    "title": "MINAM presenta Estrategia Nacional de Bosques y Cambio Climático actualizada",
+    "summary": "El Ministerio del Ambiente (MINAM) presentó la actualización de la Estrategia Nacional sobre Bosques y Cambio Climático (ENBCC), que incluye metas de reducción de deforestación al 2030. La estrategia incorpora acciones específicas para ecosistemas andinos, incluyendo los bosques relictos de la sierra como los queñuales de Áncash, y establece mecanismos de pago por servicios ecosistémicos.",
+    "date": "2024-03-05",
+    "source": "MINAM",
+    "sourceUrl": "https://www.gob.pe/minam",
+    "imageAlt": "Presentación de la Estrategia Nacional de Bosques y Cambio Climático en Lima"
+  },
+  {
+    "id": 5,
+    "title": "Comunidades campesinas de Áncash restauran 500 hectáreas de bosques nativos",
+    "summary": "Comunidades campesinas de las provincias de Recuay y Bolognesi, en Áncash, lograron restaurar aproximadamente 500 hectáreas de bosques nativos con apoyo del programa Bosques del MINAM y cooperación internacional. El proyecto incluyó la plantación de especies nativas como queñua, quishuar y colle, y la implementación de sistemas agroforestales que combinan producción agrícola con conservación forestal.",
+    "date": "2025-02-18",
+    "source": "MINAM - Programa Bosques",
+    "sourceUrl": "https://www.bosques.gob.pe/",
+    "imageAlt": "Comuneros de Áncash plantando árboles nativos en ladera andina"
+  },
+  {
+    "id": 6,
+    "title": "Nueva Ley Forestal fortalece sanciones contra tala ilegal en regiones andinas",
+    "summary": "El Congreso de la República aprobó modificaciones a la Ley Forestal y de Fauna Silvestre (Ley N° 29763), fortaleciendo las sanciones contra la tala ilegal y el cambio de uso de suelo forestal. Las modificaciones incluyen penas más severas para quienes deforesten bosques nativos en zonas de protección, como las cabeceras de cuenca en la región Áncash, y establecen incentivos económicos para la conservación comunitaria.",
+    "date": "2023-11-28",
+    "source": "Congreso de la República del Perú",
+    "sourceUrl": "https://www.gob.pe/congreso",
+    "imageAlt": "Sesión del Congreso peruano debatiendo la Ley Forestal y de Fauna Silvestre"
+  }
+]
